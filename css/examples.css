@@ -1,0 +1,120 @@
+/* --- Зона предпросмотра (холст) --- */
+.preview-area {
+  background: #fff;
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+  padding: 60px; 
+  border: 1px solid var(--border);
+  min-height: 600px;
+}
+
+/* --- Кнопки в панели управления --- */
+.toggle-btn {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 10px 12px;
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-size: 14px;
+  border-radius: 0;
+  transition: all 0.2s;
+  text-align: left;
+}
+.toggle-btn:hover { background: rgba(43, 43, 43, 0.03); }
+.toggle-btn.active { 
+  border-color: var(--accent); 
+  background: var(--accent);
+  color: #ffffff;
+  font-weight: 500; 
+}
+.toggle-btn span { flex-shrink: 0; }
+
+/* --- Макет: Открытка (Постер) --- */
+.mock-poster {
+  width: 100%; 
+  max-width: 360px; 
+  aspect-ratio: 4/5;
+  background: var(--bg); 
+  color: var(--text);
+  padding: 40px; 
+  display: flex; 
+  flex-direction: column; 
+  justify-content: space-between;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08); 
+  border: 1px solid var(--border);
+}
+.mock-poster h2 { 
+  font-family: var(--font-heading); 
+  font-size: 42px; 
+  line-height: 1.05; 
+  margin: 0; 
+  letter-spacing: -0.02em; 
+}
+.mock-poster .accent-line { 
+  width: 48px; 
+  height: 3px; 
+  background: var(--accent); 
+  margin: 24px 0; 
+}
+.mock-poster p { 
+  font-size: 18px; 
+  font-family: var(--font-body); 
+  line-height: 1.4; 
+  margin: 0; 
+}
+.mock-poster .footer { 
+  font-size: 10px; 
+  text-transform: uppercase; 
+  letter-spacing: 0.1em; 
+  opacity: 0.5; 
+}
+
+/* --- Макет: Карточка заказа --- */
+.mock-card {
+  width: 100%; 
+  max-width: 360px; 
+  aspect-ratio: 1/1;
+  background: var(--bg); 
+  color: var(--text);
+  display: flex; 
+  flex-direction: column;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08); 
+  border: 1px solid var(--border);
+}
+.mock-card .bar { height: 12px; background: var(--accent); }
+.mock-card .content { 
+  padding: 40px; 
+  display: flex; 
+  flex-direction: column; 
+  justify-content: space-between; 
+  height: 100%; 
+}
+.mock-card h3 { 
+  font-family: var(--font-heading); 
+  font-size: 28px; 
+  margin: 0 0 12px 0; 
+}
+.mock-card p { 
+  font-size: 15px; 
+  line-height: 1.5; 
+  margin: 0; 
+  color: rgba(43, 43, 43, 0.8); 
+}
+.mock-card .mock-btn { 
+  align-self: flex-start; 
+  background: var(--accent); 
+  color: #fff; 
+  padding: 10px 20px; 
+  font-size: 13px; 
+  margin-top: 24px; 
+  border: none; 
+  border-radius: 0;
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-weight: 500;
+}

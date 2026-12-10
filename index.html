@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Свежо — Главная</title>
+  <link rel="stylesheet" href="common.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header no-print">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Свежо</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Главная</a></li>
+        <li><a href="typography.html">Типографика</a></li>
+        <li><a href="color.html">Палитра</a></li>
+        <li><a href="examples.html">Примеры</a></li>
+      </ul>
+      <a href="examples.html#print" class="btn">Печать PDF</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start;">
+      <div>
+        <h1 class="section-title">Смыслы и позиционирование</h1>
+        
+        <div class="edit-block" id="briefEditBlock" style="background: #fff; border: 1px solid var(--border); padding: 32px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; border-bottom: 1px solid var(--border); padding-bottom: 12px;">
+            <h3 style="font-family: var(--font-heading); font-size: 24px;">Бриф бренда</h3>
+            <button class="btn-outline" id="editToggleBtn" style="padding: 8px; border: none;" aria-label="Редактировать">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"></path></svg>
+            </button>
+          </div>
+          
+          <div class="brief-content">
+            <!-- Заголовок -->
+            <h2 id="view-title" style="font-family: var(--font-heading); font-size: 32px; margin-bottom: 16px; line-height: 1.2;"></h2>
+            <input type="text" id="edit-title" class="edit-input" style="display: none; width: 100%; padding: 8px; margin-bottom: 16px; font-family: var(--font-heading); font-size: 24px; font-weight: bold; border: 1px solid var(--border);">
+            
+            <!-- Описание -->
+            <p id="view-desc" style="margin-bottom: 24px; color: rgba(43, 43, 43, 0.8);"></p>
+            <textarea id="edit-desc" class="edit-input" rows="3" style="display: none; width: 100%; padding: 8px; margin-bottom: 16px; border: 1px solid var(--border);"></textarea>
+            
+            <dl style="display: flex; flex-direction: column; gap: 20px;">
+              <div>
+                <dt style="font-size: 12px; text-transform: uppercase; color: rgba(43,43,43,0.5); margin-bottom: 4px;">Слоган</dt>
+                <dd id="view-slogan" style="font-size: 16px; font-weight: 500;"></dd>
+                <input type="text" id="edit-slogan" class="edit-input" style="display: none; width: 100%; padding: 8px; border: 1px solid var(--border);">
+              </div>
+              <div>
+                <dt style="font-size: 12px; text-transform: uppercase; color: rgba(43,43,43,0.5); margin-bottom: 4px;">Аудитория</dt>
+                <dd id="view-audience" style="font-size: 16px; font-weight: 500;"></dd>
+                <input type="text" id="edit-audience" class="edit-input" style="display: none; width: 100%; padding: 8px; border: 1px solid var(--border);">
+              </div>
+              <div>
+                <dt style="font-size: 12px; text-transform: uppercase; color: rgba(43,43,43,0.5); margin-bottom: 4px;">Характер</dt>
+                <dd id="view-character" style="font-size: 16px; font-weight: 500;"></dd>
+                <input type="text" id="edit-character" class="edit-input" style="display: none; width: 100%; padding: 8px; border: 1px solid var(--border);">
+              </div>
+            </dl>
+          </div>
+
+          <div id="edit-actions" style="display: none; gap: 12px; margin-top: 24px;">
+            <button class="btn btn-dark" id="save-btn">Сохранить</button>
+            <button class="btn btn-outline" id="cancel-btn">Отменить</button>
+          </div>
+        </div>
+      </div>
+      
+      <div style="background: #e0dcd3; aspect-ratio: 3/4; display: flex; align-items: center; justify-content: center; color: rgba(43,43,43,0.4); font-size: 14px; border: 1px solid var(--border);">
+        [ Здесь будет атмосферное фото букета ]
+      </div>
+    </div>
+
+    <div class="next-section">
+      <a href="typography.html" class="btn-next">
+        Далее: Типографика
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      </a>
+    </div>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

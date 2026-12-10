@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Свежо — Типографика</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header no-print">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Свежо</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="typography.html" class="active">Типографика</a></li>
+        <li><a href="color.html">Палитра</a></li>
+        <li><a href="examples.html">Примеры</a></li>
+      </ul>
+      <a href="examples.html#print" class="btn">Печать PDF</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Типографика</h1>
+    <p class="section-desc">Контраст между строгой функциональностью и артистичной выразительностью. Два шрифта, которые создают характер.</p>
+
+    <div class="type-grid">
+      <div class="type-card">
+        <h3 style="font-family: var(--font-heading);">Playfair Display</h3>
+        <span class="role">Заголовки и акценты</span>
+        <div class="type-sample-display" style="font-family: var(--font-heading);">Свежий взгляд на искусство</div>
+        <ul class="type-rules">
+          <li>Контрастная антиква с засечками.</li>
+          <li>Отсылает к журнальной вёрстке и музейным афишам.</li>
+          <li>Придает тексту вес и артистизм.</li>
+        </ul>
+      </div>
+      <div class="type-card">
+        <h3 style="font-family: var(--font-body);">Inter</h3>
+        <span class="role">Основной текст</span>
+        <div class="type-sample-display" style="font-family: var(--font-body); font-size: 20px;">Мы собираем букеты из сезонных растений с вниманием к каждой детали.</div>
+        <ul class="type-rules">
+          <li>Нейтральный гротеск без засечек.</li>
+          <li>Создан для экранов, обеспечивает идеальную читаемость.</li>
+          <li>Используется для описаний и интерфейса.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="interactive-panel" id="typePanel" style="background: #fff; border: 1px solid var(--border); padding: 32px; margin-top: 32px;">
+      <h2 style="font-family: var(--font-heading); font-size: 28px; margin-bottom: 8px;">Примеры применения</h2>
+      <p style="font-size: 15px; color: rgba(43, 43, 43, 0.7); margin-bottom: 24px;">Посмотрите, как текст выглядит в реальной жизни. Напишите свой пример.</p>
+      
+      <div class="controls-row" style="display: flex; gap: 16px; margin-bottom: 32px; border-bottom: 1px solid var(--border); padding-bottom: 24px; flex-wrap: wrap;">
+        <button class="toggle-btn" onclick="setRatioMode(1)">Крупный заголовок</button>
+        <button class="toggle-btn" onclick="setRatioMode(2)">Сбалансированный</button>
+        <button class="toggle-btn" onclick="setRatioMode(3)">Акцент на тексте</button>
+      </div>
+
+      <div style="margin-bottom: 24px;">
+        <label style="font-size: 12px; text-transform: uppercase; color: rgba(43,43,43,0.5); margin-bottom: 8px; display: block;">Ваш текст</label>
+        <input type="text" id="customTypeText" value="Букет — это тоже искусство. Просто его дарят." style="width: 100%; padding: 12px; border: 1px solid var(--border); font-size: 16px;">
+      </div>
+
+      <div class="preview-canvas ratio-mode-1" id="typePreview" style="background: #fff; padding: 40px; border: 1px solid var(--border); min-height: 200px; display: flex; flex-direction: column; justify-content: center;">
+        <h2 id="typePreviewTitle">Букет — это тоже искусство.</h2>
+        <p id="typePreviewText">Просто его дарят.</p>
+      </div>
+    </div>
+
+    <div class="next-section">
+      <a href="color.html" class="btn-next">
+        Далее: Палитра
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      </a>
+    </div>
+  </main>
+
+  <script type="module" src="js/type.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Свежо — Палитра</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="css/color.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header no-print">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Свежо</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="typography.html">Типографика</a></li>
+        <li><a href="color.html" class="active">Палитра</a></li>
+        <li><a href="examples.html">Примеры</a></li>
+      </ul>
+      <a href="examples.html#print" class="btn">Печать PDF</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Палитра</h1>
+    <p class="section-desc">Цветовая система бренда. Три согласованные палитры для разных настроений и контекстов.</p>
+
+    <div class="palette-grid" id="paletteGrid">
+      <!-- Рендерится из JS -->
+    </div>
+
+    <div style="max-width: 700px; margin-top: 40px;">
+      <h3 style="font-family: var(--font-heading); font-size: 28px; margin-bottom: 16px;">Правила использования</h3>
+      <ul style="list-style: none; padding: 0;">
+        <li style="margin-bottom: 16px; padding-left: 24px; position: relative;">
+          <span style="position: absolute; left: 0; color: var(--accent); font-size: 12px; top: 4px;">●</span>
+          <strong>Фон и Текст:</strong> Всегда используйте только контрастные пары из выбранной палитры. Текст должен легко читаться.
+        </li>
+        <li style="margin-bottom: 16px; padding-left: 24px; position: relative;">
+          <span style="position: absolute; left: 0; color: var(--accent); font-size: 12px; top: 4px;">●</span>
+          <strong>Акцент:</strong> Используется дозированно — для кнопок, ссылок и важных деталей (не более 10% макета).
+        </li>
+        <li style="margin-bottom: 16px; padding-left: 24px; position: relative;">
+          <span style="position: absolute; left: 0; color: var(--accent); font-size: 12px; top: 4px;">●</span>
+          <strong>Читаемость:</strong> Контраст текста к фону должен быть не ниже стандарта WCAG AA (4.5:1).
+        </li>
+      </ul>
+    </div>
+
+    <div class="next-section">
+      <a href="examples.html" class="btn-next">
+        Далее: Примеры
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      </a>
+    </div>
+  </main>
+
+  <script type="module" src="js/color.js"></script>
+</body>
+</html>

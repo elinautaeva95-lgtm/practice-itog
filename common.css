@@ -1,0 +1,143 @@
+/* common.css */
+:root {
+  --bg: #F5F0E8;
+  --text: #2B2B2B;
+  --accent: #B85C38;
+  --font-body: 'Inter', sans-serif;
+  --font-heading: 'Playfair Display', serif;
+  --border: rgba(43, 43, 43, 0.15);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* --- Кнопки --- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent);
+  color: #ffffff;
+  border: 1px solid var(--accent);
+  border-radius: 0; /* Острые углы */
+  padding: 12px 24px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+.btn:hover { background: #9a4a2b; border-color: #9a4a2b; }
+
+.btn-outline {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--text);
+}
+.btn-outline:hover { background: rgba(43, 43, 43, 0.05); }
+
+.btn-dark {
+  background: var(--text);
+  color: #ffffff;
+  border: 1px solid var(--text);
+}
+.btn-dark:hover { background: #000000; border-color: #000000; }
+
+/* --- Навигация --- */
+.header {
+  position: sticky;
+  top: 0;
+  background: rgba(245, 240, 232, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  z-index: 100;
+}
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+}
+.nav-links {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+.nav-links a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  padding-bottom: 4px;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+.nav-links a:hover, .nav-links a.active {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* --- Общие стили контента --- */
+.container { max-width: 1200px; margin: 0 auto; padding: 60px 24px; }
+.section-title {
+  font-family: var(--font-heading);
+  font-size: 48px;
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+.section-desc {
+  font-size: 18px;
+  max-width: 600px;
+  color: rgba(43, 43, 43, 0.8);
+  margin-bottom: 48px;
+}
+
+/* --- Кнопка Далее --- */
+.next-section {
+  margin-top: 80px;
+  padding-top: 40px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: flex-end;
+}
+.btn-next {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.2s;
+}
+.btn-next:hover { color: var(--accent); }
+.btn-next svg { width: 20px; height: 20px; transition: transform 0.2s; }
+.btn-next:hover svg { transform: translateX(4px); }
+
+/* --- Печать --- */
+@media print {
+  .no-print, .header, .next-section, .controls-panel, .btn { display: none !important; }
+  body { background: #fff; color: #000; }
+  .print-only { display: block !important; }
+  .container { padding: 0; max-width: 100%; }
+}
+.print-only { display: none; }
